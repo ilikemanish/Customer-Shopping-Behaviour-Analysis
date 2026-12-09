@@ -143,7 +143,7 @@ SQL Server was used to answer key stakeholder questions using aggregations, filt
 An interactive Power BI dashboard was built to give stakeholders a single-screen view of customer segments, sales performance, and shopping trends.
 
 <div align="center">
-  <img src="Dashboard%20Preview.png" alt="Customer Shopping Behavior Dashboard" width="90%" />
+  <img src="Dashboard_Preview.png" alt="Customer Shopping Behavior Dashboard" width="90%" />
 </div>
 
 <br />
