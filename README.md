@@ -1,50 +1,80 @@
-🛍️ Customer Shopping Behavior Analysis
+<div align="center">
 
-An End-to-End Data Analytics Project Using Python, SQL Server & Power BI
+# 🛍️ Customer Shopping Behavior Analysis
 
-"Python" (https://img.shields.io/badge/Python-Data%20Cleaning-blue?logo=python)
-"SQL Server" (https://img.shields.io/badge/SQL%20Server-Data%20Analysis-red?logo=microsoftsqlserver)
-"Power BI" (https://img.shields.io/badge/Power%20BI-Dashboard-yellow?logo=powerbi)
-"Status" (https://img.shields.io/badge/Project-Completed-success)
+### *An End-to-End Data Analytics Project Using Python, SQL Server & Power BI*
 
----
+[![Python](https://img.shields.io/badge/Python-Data%20Cleaning-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Pandas](https://img.shields.io/badge/Pandas-Data%20Transformation-150458?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org/)
+[![SQL Server](https://img.shields.io/badge/SQL%20Server-Data%20Analysis-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](https://www.microsoft.com/en-us/sql-server)
+[![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
+[![Status](https://img.shields.io/badge/Status-Completed-2EA44F?style=for-the-badge)](https://github.com/ilikemanish)
 
-📌 Project Overview
+<p align="center">
+  <a href="#-project-overview">Overview</a> •
+  <a href="#-technology-stack">Tech Stack</a> •
+  <a href="#-end-to-end-workflow">Workflow</a> •
+  <a href="#-2-sql-server--business-analysis">SQL Analysis</a> •
+  <a href="#-3-power-bi--interactive-dashboard">Dashboard</a> •
+  <a href="#-4-business-insights--recommendations">Recommendations</a>
+</p>
 
-Customer Shopping Behavior Analysis is an end-to-end data analytics project focused on understanding customer purchasing patterns, shopping preferences, revenue performance, and customer segmentation.
-
-The project uses Python for data preparation and cleaning, SQL Server for business analysis, and Power BI for interactive dashboard development.
-
-The objective is to transform raw customer shopping data into meaningful insights that can help businesses understand their customers and make better data-driven decisions.
-
-🎯 Business Objectives
-
-- Understand customer purchasing behavior and preferences.
-- Analyze revenue across gender and age groups.
-- Compare subscribed and non-subscribed customers.
-- Identify top-performing products and categories.
-- Evaluate the impact of discounts on purchasing decisions.
-- Analyze shipping preferences and customer ratings.
-- Identify new, returning, and loyal customers.
-- Present business insights through an interactive Power BI dashboard.
-
-🛠️ Technology Stack
-
-Technology| Purpose
-Python| Data preparation and cleaning
-Pandas| Data manipulation and transformation
-SQL Server| Data storage and business analysis
-SQL| Querying and extracting insights
-Power BI| Interactive dashboard development
-Excel / CSV| Dataset handling and validation
-Jupyter Notebook| Python development environment
+</div>
 
 ---
 
-📂 Repository Structure
+## 📌 Project Overview
 
-The repository is organized into separate folders for each stage of the project.
+**Customer Shopping Behavior Analysis** is an end-to-end data analytics project focused on uncovering customer purchasing patterns, shopping preferences, revenue drivers, and customer segments.
 
+Using **Python** for data cleaning and preparation, **SQL Server** for business querying, and **Power BI** for interactive visualization, this project transforms raw transactional data into actionable insights for data-driven decision-making.
+
+### 🎯 Business Objectives
+
+- Understand customer purchasing behavior, preferences, and spending patterns.
+- Analyze revenue distribution across **gender** and **age groups**.
+- Compare **subscribed vs. non-subscribed** customers in terms of spending and revenue.
+- Identify **top-performing products** and high-revenue categories.
+- Evaluate the impact of **discounts** on purchasing decisions.
+- Analyze **shipping preferences** and **customer review ratings**.
+- Segment customers into **New, Returning, and Loyal** groups.
+- Deliver an interactive **Power BI dashboard** for executive exploration.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+| :--- | :--- |
+| **Python** | Data preparation, cleaning, and feature engineering |
+| **Pandas** | Data manipulation, imputation, and transformation |
+| **SQL Server** | Relational database storage and business analysis |
+| **SQL** | Writing analytical queries (aggregations, CTEs, window functions) |
+| **Power BI** | Interactive dashboard design and KPI reporting |
+| **Excel / CSV** | Raw dataset handling and initial validation |
+| **Jupyter Notebook** | Interactive Python development environment |
+
+---
+
+## 🔄 End-to-End Workflow
+
+```text
+Raw Dataset (CSV) ──▶ Python (Cleaning & Prep) ──▶ SQL Server (Business Queries) ──▶ Power BI (Dashboard) ──▶ Business Recommendations
+```
+
+1. **Data Collection:** Sourced the raw customer shopping behavior dataset.
+2. **Data Exploration & Preparation:** Imported and profiled the dataset in Python.
+3. **Data Cleaning:** Handled missing values, standardized column naming, and engineered features.
+4. **Database Setup:** Loaded the cleaned dataset into SQL Server.
+5. **SQL Analysis:** Answered 10 core business questions using structured SQL queries.
+6. **Dashboard Development:** Connected SQL Server data to Power BI to build interactive visuals.
+7. **Insights & Recommendations:** Translated analytical findings into actionable business strategies.
+
+---
+
+## 📂 Repository Structure
+
+```text
 Customer-Shopping-Behaviour-Analysis/
 │
 ├── Documentation/
@@ -67,158 +97,113 @@ Customer-Shopping-Behaviour-Analysis/
 │   └── Technology logos and icons
 │
 ├── Dashboard Preview.png
-│
 └── README.md
-
-Note: The filenames inside the folders are illustrative. If your actual filenames differ, keep your existing filenames and update the paths accordingly.
-
----
-
-🔄 Project Workflow
-
-The project follows a structured data analytics workflow:
-
-1. Data Collection: Obtained the raw customer shopping dataset.
-2. Data Preparation: Imported and explored the dataset using Python.
-3. Data Cleaning: Handled missing values, standardized columns, and performed transformations.
-4. Database Setup: Loaded the cleaned dataset into SQL Server.
-5. SQL Analysis: Wrote SQL queries to answer important business questions.
-6. Dashboard Development: Connected the analyzed data to Power BI and created interactive visualizations.
-7. Business Recommendations: Interpreted the findings and identified potential business improvement opportunities.
+```
 
 ---
 
-🐍 1. Python – Data Preparation & Cleaning
+## 🐍 1. Python – Data Preparation & Cleaning
 
-Python and Pandas were used to inspect, clean, and prepare the raw dataset for analysis.
+Python and Pandas were used to inspect, clean, and transform the raw dataset before database ingestion.
 
-Data Cleaning Steps
+- **Missing Value Imputation:** Identified 37 missing review ratings and imputed them using the **median rating within each product category**.
+- **Column Standardization:** Converted all column headers to lowercase `snake_case` for SQL compatibility and consistency.
+- **Feature Engineering (`age_group`):** Categorized customers into structured age brackets for demographic analysis.
+- **Purchase Frequency Transformation:** Mapped categorical purchase frequencies into numeric day-interval values.
+- **Redundancy Removal:** Dropped `promo_code_used` after confirming it was 100% identical to `discount_applied`.
+- **Final Validation:** Verified data types and confirmed zero remaining null values.
 
-1. Handling Missing Values: Identified missing review ratings and imputed 37 missing values using the median rating within each product category.
-2. Standardizing Column Names: Converted column names into lowercase snake_case format for consistency.
-3. Creating Age Groups: Created an "age_group" column to categorize customers into different age segments.
-4. Purchase Frequency Transformation: Converted purchase frequency categories into numeric day values.
-5. Removing Redundant Columns: Removed "promo_code_used" because it matched "discount_applied" across the records.
-6. Data Validation: Checked the cleaned dataset to ensure that no missing values remained.
-
-Outcome: Prepared a consistent dataset for SQL analysis and Power BI visualization.
+> **Outcome:** Produced a clean, analysis-ready dataset tailored for SQL Server querying and Power BI reporting.
 
 ---
 
-🗄️ 2. SQL Server – Data Analysis
+## 🗄️ 2. SQL Server – Business Analysis
 
-SQL Server was used to perform business analysis and answer important questions related to customer shopping behavior.
+SQL Server was used to answer key stakeholder questions using aggregations, filtering, grouping, and window functions.
 
-Business Questions Solved Using SQL
+| # | Business Question Solved |
+| :---: | :--- |
+| **01** | What is the total revenue generated by each gender? |
+| **02** | Do customers who use discounts spend more than the average purchase amount? |
+| **03** | Which are the top 5 products based on average review ratings? |
+| **04** | What is the average purchase amount for Standard vs. Express shipping? |
+| **05** | How do subscribed and non-subscribed customers compare in spending and total revenue? |
+| **06** | Which top 5 products have the highest discount usage percentage? |
+| **07** | How can customers be segmented into New, Returning, and Loyal groups? |
+| **08** | What are the top 3 most purchased products in each category? |
+| **09** | How many customers with more than 5 previous purchases hold a subscription? |
+| **10** | Which age groups generate the highest revenue? |
 
-No.| Business Question
-01| What is the total revenue generated by each gender?
-02| Do customers who use discounts spend more than the average purchase amount?
-03| Which are the top 5 products based on average review ratings?
-04| What is the average purchase amount for Standard and Express shipping?
-05| How do subscribed and non-subscribed customers compare in spending and revenue?
-06| Which top 5 products have the highest discount usage percentage?
-07| How can customers be segmented into New, Returning, and Loyal groups?
-08| What are the top 3 most purchased products in each category?
-09| How many customers with more than 5 previous purchases have a subscription?
-10| Which age groups generate the highest revenue?
-
-Outcome: Extracted business-focused information using SQL queries, aggregations, filtering, grouping, and window functions.
-
----
-
-📊 3. Power BI – Interactive Dashboard
-
-Power BI was used to create an interactive dashboard to visualize customer behavior and business performance.
-
-Dashboard Preview
-
-"Customer Shopping Behavior Dashboard" (Dashboard%20Preview.png)
-
-Key Performance Indicators (KPIs)
-
-- Total Customers: Overall number of customers.
-- Total Purchase Revenue: Total revenue generated from purchases.
-- Average Purchase Amount: Average spending per purchase.
-- Average Review Rating: Average customer product rating.
-
-Dashboard Visualizations
-
-- Customer distribution by subscription status.
-- Revenue by product category.
-- Sales by age group.
-- Purchase amount by gender.
-- Top 10 products by revenue.
-
-Interactive Filters (Slicers)
-
-- Subscription Status
-- Gender
-- Product Category
-- Shipping Type
-- Payment Method
-
-Outcome: Developed an interactive dashboard that helps users explore customer segments, sales performance, and purchasing trends.
+> **Outcome:** Extracted structured, business-focused answers directly from the relational database.
 
 ---
 
-💡 4. Business Insights & Recommendations
+## 📊 3. Power BI – Interactive Dashboard
 
-The analysis framework helps businesses investigate the following areas:
+An interactive Power BI dashboard was built to give stakeholders a single-screen view of customer segments, sales performance, and shopping trends.
 
-Business Area| Recommendation
-Customer Segmentation| Develop different marketing strategies for new, returning, and loyal customers.
-Subscription Analysis| Evaluate subscription benefits and improve customer retention.
-Discount Analysis| Monitor discount effectiveness and its impact on purchasing behavior.
-Product Performance| Focus on products with strong revenue and customer ratings.
-Age Group Analysis| Create targeted campaigns for different customer age segments.
-Shipping Preferences| Evaluate customer preferences for Standard and Express shipping.
-Customer Satisfaction| Monitor product ratings and identify areas for improvement.
+<div align="center">
+  <img src="Dashboard%20Preview.png" alt="Customer Shopping Behavior Dashboard" width="90%" />
+</div>
 
-These are recommended business actions to investigate using the analysis results, not claims of quantified findings.
+<br />
 
----
-
-📁 Project Documentation
-
-Detailed project documentation is available in the "Documentation/" folder.
-
-- Complete Project Report: Covers project objectives, methodology, Python cleaning, SQL analysis, and Power BI dashboard development.
-- Insights & Recommendations Report: A focused five-page report explaining business insights and recommendations.
+| Key KPIs Tracked | Core Visualizations | Interactive Slicers |
+| :--- | :--- | :--- |
+| • **Total Customers**<br>• **Total Purchase Revenue**<br>• **Average Purchase Amount**<br>• **Average Review Rating** | • Customer distribution by subscription status<br>• Revenue by product category<br>• Sales performance by age group<br>• Purchase amount by gender<br>• Top 10 products by revenue | • Subscription Status<br>• Gender<br>• Product Category<br>• Shipping Type<br>• Payment Method |
 
 ---
 
-📈 Project Outcome
+## 💡 4. Business Insights & Recommendations
 
-Through this project, I gained practical experience in:
+The analytical framework supports strategic decision-making across the following business areas:
 
-- Working with raw customer shopping data.
-- Cleaning and preparing datasets using Python.
-- Performing business analysis using SQL Server.
-- Writing SQL queries using aggregations and window functions.
-- Building interactive Power BI dashboards.
-- Identifying customer segments and purchasing patterns.
-- Communicating analytical findings through business recommendations.
-
----
-
-👨‍💻 About the Author
-
-Manish Kashyap
-
-Aspiring Data Analyst | Python | SQL | Excel | Power BI | Tableau
-
-I am a final-year B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning, with a strong interest in Data Analytics and Business Intelligence.
-
-I enjoy transforming raw data into meaningful insights using data cleaning, SQL analysis, and interactive dashboards.
-
-Connect With Me
-
-- GitHub: "ilikemanish" (https://github.com/ilikemanish)
-- Portfolio: "Visit My Portfolio" (https://portfolio-ci5f.vercel.app/)
+| Business Area | Strategic Recommendation |
+| :--- | :--- |
+| **Customer Segmentation** | Tailor marketing campaigns separately for New, Returning, and Loyal customer segments. |
+| **Subscription Strategy** | Evaluate subscription perks and launch targeted offers to improve retention and conversion. |
+| **Discount Optimization** | Monitor discount effectiveness to ensure promotions drive incremental spend rather than margin erosion. |
+| **Product Performance** | Prioritize inventory and marketing spend on products combining strong revenue with high review ratings. |
+| **Demographic Targeting** | Design age-specific campaigns aligned with the highest-performing customer age brackets. |
+| **Shipping Experience** | Benchmark Standard vs. Express shipping preferences to optimize delivery options and pricing. |
+| **Customer Satisfaction** | Track product ratings continuously to catch quality issues early and boost repeat purchases. |
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository and share your feedback!
+## 📁 Project Documentation
 
-Thank you for visiting my project! 🚀
+Detailed reports are available in the [`Documentation/`](./Documentation/) folder:
+
+- **Complete Project Report:** Covers business objectives, methodology, Python cleaning steps, SQL analysis, and Power BI dashboard architecture.
+- **Insights & Recommendations Report:** A focused 5-page executive summary highlighting business findings and strategic next steps.
+
+---
+
+## 📈 Key Takeaways & Skills Demonstrated
+
+- End-to-end data pipeline execution from raw CSV to executive dashboard.
+- Data cleaning, imputation, and feature engineering using **Python & Pandas**.
+- Relational querying with aggregations, CTEs, and window functions in **SQL Server**.
+- Interactive KPI tracking and multi-slicer dashboard design in **Power BI**.
+- Translating technical analysis into clear, business-ready recommendations.
+
+---
+
+## 👨‍💻 About the Author
+
+**Manish Kashyap**  
+*Aspiring Data Analyst | Python • SQL • Excel • Power BI • Tableau*
+
+Final-year B.Tech Computer Science student specializing in Artificial Intelligence & Machine Learning, passionate about Data Analytics and Business Intelligence. I enjoy turning raw data into clear, actionable stories through clean pipelines, SQL analysis, and interactive dashboards.
+
+[![GitHub](https://img.shields.io/badge/GitHub-ilikemanish-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ilikemanish)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-0A66C2?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-ci5f.vercel.app/)
+
+---
+
+<div align="center">
+
+⭐ **If you found this project helpful, consider giving the repository a star!** ⭐  
+*Thank you for visiting!* 🚀
+
+</div>
